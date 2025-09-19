@@ -1,0 +1,6 @@
+@ShippingOrder_HostAddress = http://localhost:5212
+
+GET {{ShippingOrder_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
